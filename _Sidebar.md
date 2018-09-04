@@ -1,2 +1,2 @@
 ### Gusn
-1. [Wormsket](https://github.com/tapochqa/Arsenal-mod/wiki/Wormsket)
+[Wormsket](https://github.com/tapochqa/Arsenal-mod/wiki/Wormsket)
