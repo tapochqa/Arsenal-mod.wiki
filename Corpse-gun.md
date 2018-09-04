@@ -11,9 +11,9 @@ Item|Mount
 Characteristic | Value
 :--------------|------:
 Type|ranged
-Damage|20
-Speed|20
-Knockback|0
-[Quality](http://terraria.wikia.com/wiki/Quality)|Green
+Damage|60
+Speed|60
+Knockback|5
+[Quality](http://terraria.wikia.com/wiki/Quality)|Orange
 ## Changelog
 0.1.2: Added
