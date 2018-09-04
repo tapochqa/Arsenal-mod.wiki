@@ -1,4 +1,4 @@
-![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/EvolutionGun/WG2crimzone.png)\
+![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/EvolutionGun/WG2crimzon.png)\
 LVL2
 ## Description
 ????????????????????????
