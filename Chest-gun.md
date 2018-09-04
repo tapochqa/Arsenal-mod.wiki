@@ -1,4 +1,4 @@
-![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/JungleCG.png "Jungle") ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/HallowedCG.png) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/FrozenCG.png) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/CrimsonCG.png) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/CorruptionCG.png)\
+![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/JungleCG.png "Jungle") ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/HallowedCG.png "Hallowed") ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/FrozenCG.png "Frozen") ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/CrimsonCG.png "Crimson") ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/ChestGuns/CorruptionCG.png "Corruption")\
 Chestgun seriously???
 ## Description
 ????????????????????????
