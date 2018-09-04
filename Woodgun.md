@@ -14,6 +14,6 @@ Type|ranged
 Damage|1
 Speed|35
 Knockback|0
-[Rarity](http://terraria.wikia.com/wiki/Quality)|White
+[Quality](http://terraria.wikia.com/wiki/Quality)|White
 ## Changelog
 0.1.2: Added
