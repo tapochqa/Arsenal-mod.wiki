@@ -1,4 +1,4 @@
-![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/Seedthrower.png)
+![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/Seedthrower.png"One caught a nymph and made this.")
 ## Description
 Ranged gun shooting bullets.
 ## Craft
