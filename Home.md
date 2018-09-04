@@ -1,7 +1,7 @@
 **Arsenal** is the ranged guns mod for Terraria.\
 Content:
-* [Guns](https://github.com/tapochqa/Arsenal-mod/wiki/Guns)
 * Ammo
 * Items
+* [Guns](https://github.com/tapochqa/Arsenal-mod/wiki/Guns)
 
 **WARNING wiki is in development**
