@@ -4,4 +4,4 @@ Content:
 * Ammo
 * Items
 
-**WARNING wiki is in development**\
+**WARNING wiki is in development**
