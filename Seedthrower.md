@@ -14,6 +14,6 @@ Type|ranged
 Damage|25
 Speed|10
 Knockback|1
-Rarity|green
+Rarity|Blue
 ## Changelog
 0.1.2: Added
