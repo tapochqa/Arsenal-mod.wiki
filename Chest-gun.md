@@ -11,6 +11,11 @@ Frozen|Frozen Chest|1
 Crimson|Crimson Chest|1
 Corruption|Corruption Chest|1
 All|Lihzahrd Chest|2
+
+Item|Mount
+:---|----:
+Jungle/Hallowed/Frozen/Crimson/Corruption Chest|1
+Lihzahrd Chest|2
 ## Characteristics
 Characteristic | Value
 :--------------|------:
