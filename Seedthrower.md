@@ -1,3 +1,4 @@
+![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/Seedthrower.png)
 ## Description
 Ranged gun shooting bullets.
 ## Craft
