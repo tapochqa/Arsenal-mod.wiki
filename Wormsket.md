@@ -15,6 +15,6 @@ Type|ranged
 Damage|26
 Speed|50
 Knockback|8
-[Quality](http://terraria.wikia.com/wiki/Quality)|blue
+[Quality](http://terraria.wikia.com/wiki/Quality)|Blue
 ## Changelog
 0.1.2: Added
