@@ -1,5 +1,8 @@
 ## Description
-Ranged gun shooting bullets. Craft from 1 [Nymph's head](https://github.com/tapochqa/Arsenal-mod/wiki/Nymphshead) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/NymphsHead.png "Nymphs Head") and 10 Gold Bar.
+Ranged gun shooting bullets.
+## Craft 
+1 [Nymph's head](https://github.com/tapochqa/Arsenal-mod/wiki/Nymphshead) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/NymphsHead.png "Nymphs Head")\
+10 [Gold Bar](http://terraria.wikia.com/wiki/Gold_Bar)
 ## Characteristics
 Type: ranged\
 Damage: 25\
