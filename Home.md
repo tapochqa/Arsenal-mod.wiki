@@ -1,1 +1,6 @@
-Welcome to the Arsenal mod wiki!
+_**Arsenal**_ is the ranged guns mod for _Terraria_.
+
+New content in Arsenal:
+* Guns
+* Ammo
+* Items
