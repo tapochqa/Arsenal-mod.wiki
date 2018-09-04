@@ -1,4 +1,4 @@
-_**Arsenal**_ is the ranged guns mod for _Terraria_.
+**Arsenal** is the ranged guns mod for Terraria.
 
 New content in Arsenal:
 * Guns
