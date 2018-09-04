@@ -1,10 +1,10 @@
 ## Guns
 * [Wormsket](https://github.com/tapochqa/Arsenal-mod/wiki/Wormsket)
 * [Seedthrower](https://github.com/tapochqa/Arsenal-mod/wiki/Seedthrower)
-* [Woodgun](https://github.com/tapochqa/Arsenal-mod/wiki/Woodgun)
+* [Wood gun](https://github.com/tapochqa/Arsenal-mod/wiki/Wood-gun)
 * [Bloody Dick](https://github.com/tapochqa/Arsenal-mod/wiki/Bloody-Dick)
-* [Shadow punisher](https://github.com/tapochqa/Arsenal-mod/wiki/Shadowpunisher)
-* [Corpse gun](https://github.com/tapochqa/Arsenal-mod/wiki/Corpsegun)
-* [Chest gun](https://github.com/tapochqa/Arsenal-mod/wiki/Chestgun)
+* [Shadow Punisher](https://github.com/tapochqa/Arsenal-mod/wiki/Shadow-Punisher)
+* [Corpse gun](https://github.com/tapochqa/Arsenal-mod/wiki/Corpse-gun)
+* [Chest gun](https://github.com/tapochqa/Arsenal-mod/wiki/Chest-gun)
 ## Ammo
 ## Items
