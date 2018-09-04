@@ -18,6 +18,6 @@ Type|ranged
 Damage|150
 Speed|50
 Knockback|8
-[Quality](http://terraria.wikia.com/wiki/Quality)|Green
+[Quality](http://terraria.wikia.com/wiki/Quality)|Lime
 ## Changelog
 0.1.2: Added
