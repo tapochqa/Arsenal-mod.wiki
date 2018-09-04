@@ -7,4 +7,4 @@
 * [Corpse gun](https://github.com/tapochqa/Arsenal-mod/wiki/Corpsegun)
 * [Chest gun](https://github.com/tapochqa/Arsenal-mod/wiki/Chestgun)
 ## Ammo
-## Item
+## Items
