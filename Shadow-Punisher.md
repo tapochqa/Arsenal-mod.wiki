@@ -5,7 +5,7 @@ LVL2
 ## Craft
 Item|Mount
 :---|----:
-[Wood Gun](https://github.com/tapochqa/Arsenal-mod/wiki/Woodgun) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/EvolutionGun/Woodgun.png)|1
+[Wood Gun](https://github.com/tapochqa/Arsenal-mod/wiki/Wood-Gun) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/Guns/EvolutionGun/Woodgun.png)|1
 [Demonite Bar](http://terraria.wikia.com/wiki/Demonite_Bar)|20
 ## Characteristics
 Characteristic | Value
