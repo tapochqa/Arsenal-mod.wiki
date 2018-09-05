@@ -5,7 +5,7 @@ Ranged gun shooting bullets.
 ## Craft
 Item|Mount
 :---|----:
-[Nymph's head](https://github.com/tapochqa/Arsenal-mod/wiki/Nymphshead) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/NymphsHead.png "Nymphs Head")|1
+[Nymph's head](https://github.com/tapochqa/Arsenal-mod/wiki/Nymph's-Head) ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/NymphsHead.png "Nymphs Head")|1
 [Gold Bar](http://terraria.wikia.com/wiki/Gold_Bar)|10
 ## Characteristics
 Characteristic | Value
