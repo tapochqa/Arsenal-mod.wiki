@@ -1,6 +1,9 @@
 ## Ammo
+* [Chest bullet](https://github.com/tapochqa/Arsenal-mod/wiki/Chest-bullet)
+* [Corpse](https://github.com/tapochqa/Arsenal-mod/wiki/Corpse)
 ## Items
 * [Nymph's Head](https://github.com/tapochqa/Arsenal-mod/wiki/Nymph's-Head)
+* [Piece Of Flesh](https://github.com/tapochqa/Arsenal-mod/wiki/Piece-Of-Flesh)
 ## Guns
 * [Bloody Dick](https://github.com/tapochqa/Arsenal-mod/wiki/Bloody-Dick)
 * [Corpse gun](https://github.com/tapochqa/Arsenal-mod/wiki/Corpse-gun)
