@@ -1,7 +1,7 @@
 ![](https://github.com/tapochqa/Arsenal-mod/blob/master/Items/NymphsHead.png)\
 Disgusting!
 ## Description
-Use for craft Seedthrower. Drop from [Nymph](http://terraria.wikia.com/wiki/Nymph) with 50% chance.
+Use for craft Seedthrower. Drops from [Nymph](http://terraria.wikia.com/wiki/Nymph) with 50% chance.
 ## Craft
 Item|Mount
 :---|----:
